@@ -1,0 +1,53 @@
+/* Deep Midnight Background for High Contrast */
+.stApp {
+    background-color: #020617 !important; 
+}
+
+/* VisionPro Header with Neon Cyan */
+.main-title {
+    font-size: 3.5rem;
+    font-weight: 850;
+    color: #00f2ff !important; 
+    text-align: center;
+    padding: 25px;
+    text-shadow: 0px 0px 15px rgba(0, 242, 255, 0.3);
+}
+
+/* FIX: Styling the Upload Bar to Dark Slate */
+[data-testid="stFileUploader"] {
+    background-color: #1e293b !important; 
+    border: 2px dashed #00f2ff !important; 
+    border-radius: 15px;
+}
+
+/* Making sure the "Browse files" button and text stand out */
+[data-testid="stFileUploader"] section {
+    color: #3f3737 !important;
+}
+
+[data-testid="stFileUploader"] button {
+    background-color: #00f2ff !important;
+    color: #020617 !important;
+    font-weight: bold !important;
+    border-radius: 8px !important;
+}
+
+/* Sidebar Styling */
+[data-testid="stSidebar"] {
+    background-color: #0f172a !important;
+    border-right: 2px solid #1e293b;
+}
+
+/* Status Card Contrast */
+.status-card {
+    background-color: #1e293b !important;
+    padding: 25px;
+    border-radius: 20px;
+    border: 1px solid #334155;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.6);
+}
+
+/* Pure White Text for maximum readability */
+h1, h2, h3, p, span, label, .stMarkdown {
+    color: #e2cccc !important;
+}
